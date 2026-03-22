@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "93Xj1evllCw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alice\\OneDrive\\Pictures\\Sistemas Distribuídos e Mobile\\EcoTrackApi\\EcoTrackApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alice\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\alice\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
